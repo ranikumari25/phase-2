@@ -1,0 +1,64 @@
+*{
+    font-family: Arial, sans-serif;
+}
+
+body{
+    text-align: center;
+    background: #f2f5f9;
+    color: #333;
+}
+
+ul li{
+    list-style: none;
+}
+
+nav ul{
+ background: #1f3c88;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    list-style: none;
+}
+
+li a{
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 30px;
+
+}
+
+li a:hover{
+    color: violet;
+}
+.profile-pic{
+    height: 250px;
+    border-radius: 50px;
+}
+footer{
+    color: whitesmoke;
+    font-size: 20px;
+    text-align: center;
+    background: #3e5285;
+    font-weight: bolder;
+    padding: 18px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    /* margin-top: 80px; */
+    }
+
+
+    @media (max-width: 768px){
+
+    nav ul{
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav ul li a{
+        font-size: 20px;
+    }
+}
